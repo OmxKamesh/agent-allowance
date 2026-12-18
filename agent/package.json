@@ -1,0 +1,13 @@
+{
+  "name": "agent-allowance-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "merchant": "node merchant-server.mjs",
+    "agent": "node agent.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  }
+}
